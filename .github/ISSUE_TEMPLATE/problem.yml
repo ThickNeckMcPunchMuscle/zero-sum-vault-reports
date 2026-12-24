@@ -1,0 +1,22 @@
+# The app opens this form filled in. It uses this file's name and the ids "words" and "report", so keep all three.
+name: Report a problem
+description: Something in Overworld Freeplay isn't working
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Leave out names, email addresses and passwords. Please don't attach or link games, BIOS files, firmware or keys.
+  - type: textarea
+    id: words
+    attributes:
+      label: In your own words
+      description: What did you do, and what happened?
+  - type: textarea
+    id: report
+    attributes:
+      label: From the app
+      description: The app fills this in. Without the app, tell us your handheld, the emulator and the system.
+      render: text
+    validations:
+      required: true
