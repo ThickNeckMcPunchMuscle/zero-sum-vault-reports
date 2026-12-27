@@ -1,6 +1,6 @@
-# Overworld Freeplay: problem reports
+# Zero Sum Vault: problem reports
 
-Something not working in Overworld Freeplay? Tell us here.
+Something not working in Zero Sum Vault? Tell us here.
 
 **The easy way:** in the app, open Settings and choose **Report a problem**. The app fills in your handheld, your emulator and what happened. You check it, then press Create on GitHub.
 
